@@ -1,0 +1,24 @@
+# Playoff format for the 2026 season. Teams and seeds come from the API.
+season: 2026
+team_count: 12
+byes: [1, 2, 3, 4]
+reseed: false
+
+# Each side of a game is a seed, or "winner:<game>".
+# site: home = first team listed hosts, neutral = no home field.
+bracket:
+  first_round:
+    R1A: {teams: [8, 9], site: home}
+    R1B: {teams: [5, 12], site: home}
+    R1C: {teams: [6, 11], site: home}
+    R1D: {teams: [7, 10], site: home}
+  quarterfinal:
+    QFA: {teams: [1, "winner:R1A"], site: neutral}
+    QFB: {teams: [4, "winner:R1B"], site: neutral}
+    QFC: {teams: [3, "winner:R1C"], site: neutral}
+    QFD: {teams: [2, "winner:R1D"], site: neutral}
+  semifinal:
+    SFA: {teams: ["winner:QFA", "winner:QFB"], site: neutral}
+    SFB: {teams: ["winner:QFC", "winner:QFD"], site: neutral}
+  championship:
+    F: {teams: ["winner:SFA", "winner:SFB"], site: neutral}

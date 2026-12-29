@@ -1,0 +1,8 @@
+# Seasons downloaded and used by the model.
+first_season: 2014
+last_season: 2026
+
+# Walk-forward testing: each test season is predicted using earlier seasons only.
+first_test_season: 2021
+# Latest complete season. Not used for any modeling decision until the end.
+holdout_season: 2025

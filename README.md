@@ -3,7 +3,8 @@
 Given the selected playoff field, estimate each team's chance of reaching every
 round and winning the title.
 
-**Status:** data pipeline built. Features, models, simulator and website are next.
+**Status:** data pipeline, pregame features and Elo baseline built. Machine learning
+models, simulator and website are next.
 
 ## Setup
 
@@ -47,6 +48,29 @@ A full first download takes a few minutes and about 100 of the free tier's 1,000
 monthly API calls.
 
 Data: [CollegeFootballData.com](https://collegefootballdata.com).
+
+## Features and baseline
+
+```bash
+python -m cfb_sim.features.build        # one row of pregame features per game
+python -m cfb_sim.evaluation.baseline   # score Elo against Vegas
+python -m cfb_sim.forecast              # save a dated forecast of upcoming playoff games
+```
+
+Features are home minus away differences in Elo, opponent-adjusted efficiency, roster
+talent and rest, plus home field. A test changes later results and confirms that
+earlier features stay the same.
+
+Elo settings were chosen on 2016-2020 and scored on 2021-2024 (lower is better):
+
+| Forecast | Log loss | Brier score | Average margin miss |
+|---|---|---|---|
+| Home win rate | 0.681 | 0.244 | - |
+| **Elo baseline** | **0.570** | **0.195** | **13.3** |
+| Vegas line | 0.530 | 0.179 | 12.2 |
+
+The 2025 season is held out and has not been scored. Forecasts in `predictions/` are
+dated and never edited; those marked `elo_baseline` come from this simple model.
 
 ## Tests
 

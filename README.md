@@ -3,8 +3,8 @@
 Given the selected playoff field, estimate each team's chance of reaching every
 round and winning the title.
 
-**Status:** data pipeline, pregame features and Elo baseline built. Machine learning
-models, simulator and website are next.
+**Status:** data pipeline, features, Elo baseline and margin models built and
+backtested. The simulator and website are next.
 
 ## Setup
 
@@ -69,8 +69,44 @@ Elo settings were chosen on 2016-2020 and scored on 2021-2024 (lower is better):
 | **Elo baseline** | **0.570** | **0.195** | **13.3** |
 | Vegas line | 0.530 | 0.179 | 12.2 |
 
-The 2025 season is held out and has not been scored. Forecasts in `predictions/` are
+Forecasts in `predictions/` are
 dated and never edited; those marked `elo_baseline` come from this simple model.
+
+## Margin models
+
+```bash
+python -m cfb_sim.evaluation.backtest --tune   # choose settings on 2018-2020 (minutes)
+python -m cfb_sim.evaluation.backtest          # predict 2021-2024
+```
+
+Two models predict the point margin from the features: ridge regression and gradient
+boosting. The margin becomes a win probability using the model's typical miss, measured
+on seasons left out of training. Swapping the two teams exactly flips a prediction.
+
+Each season is predicted using earlier seasons only. Log loss, lower is better:
+
+| Forecast | 2021-2024 | 2021-2024, Nov on | 2025 (final test) | 2025, Nov on |
+|---|---|---|---|---|
+| Games | 3,136 | 1,234 | 808 | 336 |
+| Elo | 0.570 | **0.572** | **0.547** | **0.549** |
+| Ridge (chosen) | 0.557 | 0.574 | 0.550 | 0.569 |
+| Gradient boosting | **0.555** | **0.572** | - | - |
+| Vegas (benchmark) | 0.530 | 0.552 | 0.519 | 0.529 |
+
+What this shows:
+
+- **Ridge was chosen for simplicity.** Boosting's edge on 2021-2024 was 0.002, with a 95%
+  interval that includes zero.
+- **Ridge beat Elo on 2021-2024 but not on the 2025 final test.** The 2025 gap was +0.002
+  (95% interval -0.015 to +0.022), so the two are too close to separate. Ridge did miss
+  margins by less: 12.7 points against 13.1.
+- **The gain over Elo came before November.** Later in the season there was no measurable
+  improvement, and that is the part of the season closest to the playoff.
+- **Vegas is still clearly better** than every model here.
+- There are too few playoff games (20 in 2021-2024, 11 in 2025) to judge models on them.
+
+2025 was scored once, after the model was chosen, and nothing was changed afterwards.
+It can't serve as an untouched test again. Full results are in `results/`.
 
 ## Tests
 

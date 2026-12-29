@@ -2,6 +2,9 @@
 first_season: 2014
 last_season: 2026
 
+# 2014 has no talent ratings, so it only warms up Elo.
+first_train_season: 2015
+
 # Walk-forward testing: each test season is predicted using earlier seasons only.
 first_test_season: 2021
 # Latest complete season. Not used for any modeling decision until the end.
@@ -15,3 +18,12 @@ elo:
 
 # Pulls efficiency ratings toward average, roughly like adding this many average games.
 efficiency_penalty: 2.0
+
+# Settings chosen by `python -m cfb_sim.evaluation.backtest --tune` on seasons before 2021.
+models:
+  ridge: {alpha: 10}
+  boosting: {learning_rate: 0.03, max_iter: 400, max_leaf_nodes: 4, min_samples_leaf: 200}
+
+# Final choice, made on 2021-2024 before scoring the holdout. Boosting was not clearly
+# better than ridge, so the simpler model wins.
+model: ridge

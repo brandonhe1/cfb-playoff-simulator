@@ -1,0 +1,2722 @@
+{
+ "season": 2026,
+ "updated_at": "2026-12-29T18:04:58+00:00",
+ "runs": 10000,
+ "strength_share": 0.105,
+ "field": [
+  "Georgia",
+  "Utah",
+  "Notre Dame",
+  "Wake Forest",
+  "Texas",
+  "Tennessee",
+  "Miami",
+  "BYU",
+  "Indiana",
+  "Texas Tech",
+  "Iowa",
+  "Boise State"
+ ],
+ "bracket": [
+  {
+   "name": "R1A",
+   "round": "first_round",
+   "slots": [
+    7,
+    8
+   ],
+   "home": true,
+   "winner": 7,
+   "score": [
+    31,
+    21
+   ],
+   "kickoff": "2026-12-19T01:00:00+00:00"
+  },
+  {
+   "name": "R1B",
+   "round": "first_round",
+   "slots": [
+    4,
+    11
+   ],
+   "home": true,
+   "winner": 4,
+   "score": [
+    44,
+    18
+   ],
+   "kickoff": "2026-12-19T20:30:00+00:00"
+  },
+  {
+   "name": "R1C",
+   "round": "first_round",
+   "slots": [
+    5,
+    10
+   ],
+   "home": true,
+   "winner": 10,
+   "score": [
+    24,
+    25
+   ],
+   "kickoff": "2026-12-19T17:00:00+00:00"
+  },
+  {
+   "name": "R1D",
+   "round": "first_round",
+   "slots": [
+    6,
+    9
+   ],
+   "home": true,
+   "winner": 6,
+   "score": [
+    35,
+    33
+   ],
+   "kickoff": "2026-12-20T00:30:00+00:00"
+  },
+  {
+   "name": "QFA",
+   "round": "quarterfinal",
+   "slots": [
+    0,
+    "R1A"
+   ],
+   "home": false,
+   "winner": null,
+   "score": null,
+   "kickoff": "2027-01-01T21:00:00+00:00"
+  },
+  {
+   "name": "QFB",
+   "round": "quarterfinal",
+   "slots": [
+    3,
+    "R1B"
+   ],
+   "home": false,
+   "winner": null,
+   "score": null,
+   "kickoff": "2027-01-02T01:00:00+00:00"
+  },
+  {
+   "name": "QFC",
+   "round": "quarterfinal",
+   "slots": [
+    2,
+    "R1C"
+   ],
+   "home": false,
+   "winner": null,
+   "score": null,
+   "kickoff": "2027-01-01T17:00:00+00:00"
+  },
+  {
+   "name": "QFD",
+   "round": "quarterfinal",
+   "slots": [
+    1,
+    "R1D"
+   ],
+   "home": false,
+   "winner": null,
+   "score": null,
+   "kickoff": "2026-12-31T00:30:00+00:00"
+  },
+  {
+   "name": "SFA",
+   "round": "semifinal",
+   "slots": [
+    "QFA",
+    "QFB"
+   ],
+   "home": false,
+   "winner": null,
+   "score": null,
+   "kickoff": null
+  },
+  {
+   "name": "SFB",
+   "round": "semifinal",
+   "slots": [
+    "QFC",
+    "QFD"
+   ],
+   "home": false,
+   "winner": null,
+   "score": null,
+   "kickoff": null
+  },
+  {
+   "name": "F",
+   "round": "championship",
+   "slots": [
+    "SFA",
+    "SFB"
+   ],
+   "home": false,
+   "winner": null,
+   "score": null,
+   "kickoff": null
+  }
+ ],
+ "history": [
+  {
+   "at": "2026-12-19T01:00:00+00:00",
+   "replay": true,
+   "odds": {
+    "Georgia": {
+     "reach_quarterfinal": 1.0,
+     "reach_semifinal": 0.6605,
+     "reach_final": 0.4578,
+     "win_title": 0.2898
+    },
+    "Utah": {
+     "reach_quarterfinal": 1.0,
+     "reach_semifinal": 0.5683,
+     "reach_final": 0.3145,
+     "win_title": 0.1505
+    },
+    "Notre Dame": {
+     "reach_quarterfinal": 1.0,
+     "reach_semifinal": 0.56,
+     "reach_final": 0.2839,
+     "win_title": 0.1307
+    },
+    "Wake Forest": {
+     "reach_quarterfinal": 1.0,
+     "reach_semifinal": 0.58,
+     "reach_final": 0.2162,
+     "win_title": 0.1073
+    },
+    "Texas": {
+     "reach_quarterfinal": 0.7191,
+     "reach_semifinal": 0.3239,
+     "reach_final": 0.1094,
+     "win_title": 0.047
+    },
+    "Tennessee": {
+     "reach_quarterfinal": 0.5692,
+     "reach_semifinal": 0.2441,
+     "reach_final": 0.1059,
+     "win_title": 0.0451
+    },
+    "Miami": {
+     "reach_quarterfinal": 0.6343,
+     "reach_semifinal": 0.2852,
+     "reach_final": 0.1414,
+     "win_title": 0.0598
+    },
+    "BYU": {
+     "reach_quarterfinal": 0.3918,
+     "reach_semifinal": 0.0999,
+     "reach_final": 0.0441,
+     "win_title": 0.0166
+    },
+    "Indiana": {
+     "reach_quarterfinal": 0.6082,
+     "reach_semifinal": 0.2396,
+     "reach_final": 0.1501,
+     "win_title": 0.0819
+    },
+    "Texas Tech": {
+     "reach_quarterfinal": 0.3657,
+     "reach_semifinal": 0.1465,
+     "reach_final": 0.0675,
+     "win_title": 0.0281
+    },
+    "Iowa": {
+     "reach_quarterfinal": 0.4308,
+     "reach_semifinal": 0.1959,
+     "reach_final": 0.0868,
+     "win_title": 0.0353
+    },
+    "Boise State": {
+     "reach_quarterfinal": 0.2809,
+     "reach_semifinal": 0.0961,
+     "reach_final": 0.0224,
+     "win_title": 0.0079
+    }
+   }
+  },
+  {
+   "at": "2026-12-29T18:04:58+00:00",
+   "replay": false,
+   "odds": {
+    "Georgia": {
+     "reach_quarterfinal": 1.0,
+     "reach_semifinal": 0.7267,
+     "reach_final": 0.4824,
+     "win_title": 0.305
+    },
+    "Utah": {
+     "reach_quarterfinal": 1.0,
+     "reach_semifinal": 0.561,
+     "reach_final": 0.3065,
+     "win_title": 0.1495
+    },
+    "Notre Dame": {
+     "reach_quarterfinal": 1.0,
+     "reach_semifinal": 0.5617,
+     "reach_final": 0.2821,
+     "win_title": 0.1319
+    },
+    "Wake Forest": {
+     "reach_quarterfinal": 1.0,
+     "reach_semifinal": 0.5116,
+     "reach_final": 0.2034,
+     "win_title": 0.0975
+    },
+    "Texas": {
+     "reach_quarterfinal": 1.0,
+     "reach_semifinal": 0.4884,
+     "reach_final": 0.1875,
+     "win_title": 0.0851
+    },
+    "Tennessee": {
+     "reach_quarterfinal": 0.0,
+     "reach_semifinal": 0.0,
+     "reach_final": 0.0,
+     "win_title": 0.0
+    },
+    "Miami": {
+     "reach_quarterfinal": 1.0,
+     "reach_semifinal": 0.439,
+     "reach_final": 0.2154,
+     "win_title": 0.0904
+    },
+    "BYU": {
+     "reach_quarterfinal": 1.0,
+     "reach_semifinal": 0.2733,
+     "reach_final": 0.1267,
+     "win_title": 0.0564
+    },
+    "Indiana": {
+     "reach_quarterfinal": 0.0,
+     "reach_semifinal": 0.0,
+     "reach_final": 0.0,
+     "win_title": 0.0
+    },
+    "Texas Tech": {
+     "reach_quarterfinal": 0.0,
+     "reach_semifinal": 0.0,
+     "reach_final": 0.0,
+     "win_title": 0.0
+    },
+    "Iowa": {
+     "reach_quarterfinal": 1.0,
+     "reach_semifinal": 0.4383,
+     "reach_final": 0.196,
+     "win_title": 0.0842
+    },
+    "Boise State": {
+     "reach_quarterfinal": 0.0,
+     "reach_semifinal": 0.0,
+     "reach_final": 0.0,
+     "win_title": 0.0
+    }
+   }
+  }
+ ],
+ "teams": {
+  "Air Force": {
+   "elo": 1620.4,
+   "elo_before": 1518.5,
+   "record": [
+    10,
+    3
+   ],
+   "talent": -2.9414,
+   "off_ppa": 0.05147,
+   "off_success_rate": 0.04281,
+   "off_explosiveness": -0.14605,
+   "def_ppa": -0.00229,
+   "def_success_rate": 0.00477,
+   "def_explosiveness": -0.00105
+  },
+  "Akron": {
+   "elo": 1144.0,
+   "elo_before": 1144.0,
+   "record": [
+    2,
+    10
+   ],
+   "talent": -0.9212,
+   "off_ppa": -0.09738,
+   "off_success_rate": -0.02281,
+   "off_explosiveness": -0.06776,
+   "def_ppa": 0.14203,
+   "def_success_rate": 0.04514,
+   "def_explosiveness": 0.12789
+  },
+  "Alabama": {
+   "elo": 1784.2,
+   "elo_before": 1784.2,
+   "record": [
+    10,
+    3
+   ],
+   "talent": 2.2192,
+   "off_ppa": 0.11463,
+   "off_success_rate": 0.04171,
+   "off_explosiveness": 0.00177,
+   "def_ppa": -0.12791,
+   "def_success_rate": -0.04823,
+   "def_explosiveness": 0.01842
+  },
+  "App State": {
+   "elo": 1415.7,
+   "elo_before": 1346.7,
+   "record": [
+    8,
+    5
+   ],
+   "talent": -0.3709,
+   "off_ppa": -0.0579,
+   "off_success_rate": -0.02596,
+   "off_explosiveness": 0.00518,
+   "def_ppa": 0.00714,
+   "def_success_rate": 0.00647,
+   "def_explosiveness": -0.11071
+  },
+  "Arizona": {
+   "elo": 1766.0,
+   "elo_before": 1738.8,
+   "record": [
+    10,
+    3
+   ],
+   "talent": 0.2031,
+   "off_ppa": 0.087,
+   "off_success_rate": 0.03204,
+   "off_explosiveness": 0.03781,
+   "def_ppa": -0.0871,
+   "def_success_rate": -0.03415,
+   "def_explosiveness": 0.07771
+  },
+  "Arizona State": {
+   "elo": 1502.4,
+   "elo_before": 1524.2,
+   "record": [
+    6,
+    7
+   ],
+   "talent": 0.368,
+   "off_ppa": -0.03173,
+   "off_success_rate": 0.00772,
+   "off_explosiveness": -0.06836,
+   "def_ppa": -0.05128,
+   "def_success_rate": -0.01493,
+   "def_explosiveness": -0.0036
+  },
+  "Arkansas": {
+   "elo": 1490.5,
+   "elo_before": 1490.5,
+   "record": [
+    4,
+    8
+   ],
+   "talent": 0.5408,
+   "off_ppa": -0.05168,
+   "off_success_rate": 0.01259,
+   "off_explosiveness": -0.1179,
+   "def_ppa": 0.02844,
+   "def_success_rate": 0.00937,
+   "def_explosiveness": -0.06364
+  },
+  "Arkansas State": {
+   "elo": 1357.3,
+   "elo_before": 1357.3,
+   "record": [
+    5,
+    7
+   ],
+   "talent": -0.4841,
+   "off_ppa": -0.04998,
+   "off_success_rate": 0.01118,
+   "off_explosiveness": -0.09231,
+   "def_ppa": 0.08926,
+   "def_success_rate": 0.03436,
+   "def_explosiveness": 0.00739
+  },
+  "Army": {
+   "elo": 1556.5,
+   "elo_before": 1522.2,
+   "record": [
+    8,
+    5
+   ],
+   "talent": -2.7097,
+   "off_ppa": 0.09128,
+   "off_success_rate": 0.037,
+   "off_explosiveness": -0.13164,
+   "def_ppa": 0.0829,
+   "def_success_rate": 0.04603,
+   "def_explosiveness": -0.01282
+  },
+  "Auburn": {
+   "elo": 1688.8,
+   "elo_before": 1688.8,
+   "record": [
+    8,
+    4
+   ],
+   "talent": 1.1496,
+   "off_ppa": 0.09375,
+   "off_success_rate": 0.02229,
+   "off_explosiveness": 0.0519,
+   "def_ppa": -0.05304,
+   "def_success_rate": -0.02523,
+   "def_explosiveness": -0.0185
+  },
+  "BYU": {
+   "elo": 1844.1,
+   "elo_before": 1783.0,
+   "record": [
+    11,
+    2
+   ],
+   "talent": 0.1282,
+   "off_ppa": 0.12199,
+   "off_success_rate": 0.03789,
+   "off_explosiveness": -0.00803,
+   "def_ppa": -0.10036,
+   "def_success_rate": -0.04324,
+   "def_explosiveness": -0.07256
+  },
+  "Ball State": {
+   "elo": 1162.8,
+   "elo_before": 1162.8,
+   "record": [
+    3,
+    9
+   ],
+   "talent": -0.7958,
+   "off_ppa": -0.05751,
+   "off_success_rate": -0.03999,
+   "off_explosiveness": 0.03834,
+   "def_ppa": 0.15932,
+   "def_success_rate": 0.04141,
+   "def_explosiveness": 0.08242
+  },
+  "Baylor": {
+   "elo": 1555.7,
+   "elo_before": 1555.7,
+   "record": [
+    6,
+    6
+   ],
+   "talent": 0.3774,
+   "off_ppa": 0.03701,
+   "off_success_rate": -0.01202,
+   "off_explosiveness": 0.11546,
+   "def_ppa": -0.12456,
+   "def_success_rate": -0.04917,
+   "def_explosiveness": -0.00838
+  },
+  "Boise State": {
+   "elo": 1693.4,
+   "elo_before": 1727.3,
+   "record": [
+    11,
+    3
+   ],
+   "talent": -0.2269,
+   "off_ppa": 0.13769,
+   "off_success_rate": 0.0316,
+   "off_explosiveness": 0.06441,
+   "def_ppa": 0.02116,
+   "def_success_rate": 0.00152,
+   "def_explosiveness": 0.1762
+  },
+  "Boston College": {
+   "elo": 1441.2,
+   "elo_before": 1441.2,
+   "record": [
+    5,
+    7
+   ],
+   "talent": -0.0883,
+   "off_ppa": -0.1132,
+   "off_success_rate": -0.037,
+   "off_explosiveness": -0.00597,
+   "def_ppa": 0.01989,
+   "def_success_rate": 0.01941,
+   "def_explosiveness": -0.06606
+  },
+  "Bowling Green": {
+   "elo": 1207.1,
+   "elo_before": 1207.1,
+   "record": [
+    3,
+    9
+   ],
+   "talent": -0.763,
+   "off_ppa": -0.16362,
+   "off_success_rate": -0.061,
+   "off_explosiveness": -0.09668,
+   "def_ppa": 0.05965,
+   "def_success_rate": 0.02208,
+   "def_explosiveness": 0.05068
+  },
+  "Buffalo": {
+   "elo": 1495.4,
+   "elo_before": 1495.4,
+   "record": [
+    9,
+    5
+   ],
+   "talent": -0.903,
+   "off_ppa": -0.11429,
+   "off_success_rate": -0.06608,
+   "off_explosiveness": 0.00503,
+   "def_ppa": 0.03489,
+   "def_success_rate": 0.01837,
+   "def_explosiveness": -0.06111
+  },
+  "California": {
+   "elo": 1368.7,
+   "elo_before": 1368.7,
+   "record": [
+    4,
+    8
+   ],
+   "talent": 0.5882,
+   "off_ppa": -0.09226,
+   "off_success_rate": -0.03874,
+   "off_explosiveness": 0.00379,
+   "def_ppa": 0.05611,
+   "def_success_rate": -0.00143,
+   "def_explosiveness": 0.11447
+  },
+  "Central Michigan": {
+   "elo": 1356.3,
+   "elo_before": 1414.1,
+   "record": [
+    6,
+    7
+   ],
+   "talent": -0.9714,
+   "off_ppa": -0.09481,
+   "off_success_rate": -0.03279,
+   "off_explosiveness": -0.09619,
+   "def_ppa": 0.09755,
+   "def_success_rate": 0.0417,
+   "def_explosiveness": -0.08544
+  },
+  "Charlotte": {
+   "elo": 1153.1,
+   "elo_before": 1153.1,
+   "record": [
+    1,
+    11
+   ],
+   "talent": -0.7009,
+   "off_ppa": -0.12113,
+   "off_success_rate": -0.06871,
+   "off_explosiveness": 0.03644,
+   "def_ppa": 0.09025,
+   "def_success_rate": 0.075,
+   "def_explosiveness": -0.09586
+  },
+  "Cincinnati": {
+   "elo": 1476.9,
+   "elo_before": 1476.9,
+   "record": [
+    6,
+    7
+   ],
+   "talent": -0.2776,
+   "off_ppa": 0.09855,
+   "off_success_rate": 0.05547,
+   "off_explosiveness": 0.0166,
+   "def_ppa": 0.09493,
+   "def_success_rate": 0.0492,
+   "def_explosiveness": 0.00365
+  },
+  "Clemson": {
+   "elo": 1613.4,
+   "elo_before": 1613.4,
+   "record": [
+    8,
+    4
+   ],
+   "talent": 1.4046,
+   "off_ppa": -0.12377,
+   "off_success_rate": -0.05815,
+   "off_explosiveness": 0.0115,
+   "def_ppa": -0.10141,
+   "def_success_rate": -0.03741,
+   "def_explosiveness": -0.092
+  },
+  "Coastal Carolina": {
+   "elo": 1300.6,
+   "elo_before": 1300.6,
+   "record": [
+    4,
+    8
+   ],
+   "talent": -0.7216,
+   "off_ppa": -0.07878,
+   "off_success_rate": -0.03412,
+   "off_explosiveness": 0.05205,
+   "def_ppa": 0.02719,
+   "def_success_rate": 0.04078,
+   "def_explosiveness": -0.10148
+  },
+  "Colorado": {
+   "elo": 1470.9,
+   "elo_before": 1470.9,
+   "record": [
+    5,
+    7
+   ],
+   "talent": 0.4388,
+   "off_ppa": 0.00334,
+   "off_success_rate": 0.00373,
+   "off_explosiveness": 0.03325,
+   "def_ppa": -0.05205,
+   "def_success_rate": -0.01525,
+   "def_explosiveness": -0.04666
+  },
+  "Colorado State": {
+   "elo": 1175.9,
+   "elo_before": 1175.9,
+   "record": [
+    3,
+    9
+   ],
+   "talent": -0.2332,
+   "off_ppa": 0.11548,
+   "off_success_rate": 0.02446,
+   "off_explosiveness": 0.17711,
+   "def_ppa": 0.29632,
+   "def_success_rate": 0.14654,
+   "def_explosiveness": 0.01733
+  },
+  "Delaware": {
+   "elo": 1365.9,
+   "elo_before": 1401.8,
+   "record": [
+    6,
+    7
+   ],
+   "talent": -1.3875,
+   "off_ppa": 0.01731,
+   "off_success_rate": 0.00196,
+   "off_explosiveness": 0.05488,
+   "def_ppa": 0.08197,
+   "def_success_rate": 0.02825,
+   "def_explosiveness": 0.10647
+  },
+  "Duke": {
+   "elo": 1566.4,
+   "elo_before": 1593.6,
+   "record": [
+    7,
+    6
+   ],
+   "talent": -0.026,
+   "off_ppa": 0.06371,
+   "off_success_rate": -0.01241,
+   "off_explosiveness": 0.07639,
+   "def_ppa": -0.05847,
+   "def_success_rate": -0.01668,
+   "def_explosiveness": -0.09607
+  },
+  "East Carolina": {
+   "elo": 1462.7,
+   "elo_before": 1462.7,
+   "record": [
+    7,
+    5
+   ],
+   "talent": -0.3548,
+   "off_ppa": -0.10361,
+   "off_success_rate": -0.04371,
+   "off_explosiveness": -0.0132,
+   "def_ppa": -0.04179,
+   "def_success_rate": -0.02537,
+   "def_explosiveness": 0.03763
+  },
+  "Eastern Michigan": {
+   "elo": 1269.1,
+   "elo_before": 1269.1,
+   "record": [
+    5,
+    7
+   ],
+   "talent": -0.6724,
+   "off_ppa": -0.13835,
+   "off_success_rate": -0.05362,
+   "off_explosiveness": -0.06397,
+   "def_ppa": 0.10478,
+   "def_success_rate": 0.04298,
+   "def_explosiveness": 0.00079
+  },
+  "Florida": {
+   "elo": 1628.6,
+   "elo_before": 1628.6,
+   "record": [
+    8,
+    4
+   ],
+   "talent": 1.6123,
+   "off_ppa": 0.06953,
+   "off_success_rate": 0.04061,
+   "off_explosiveness": -0.08743,
+   "def_ppa": -0.07389,
+   "def_success_rate": -0.00908,
+   "def_explosiveness": -0.0577
+  },
+  "Florida Atlantic": {
+   "elo": 1532.1,
+   "elo_before": 1532.1,
+   "record": [
+    8,
+    5
+   ],
+   "talent": -0.5788,
+   "off_ppa": 0.04689,
+   "off_success_rate": 0.02682,
+   "off_explosiveness": 0.04924,
+   "def_ppa": 0.08627,
+   "def_success_rate": -0.01144,
+   "def_explosiveness": 0.3655
+  },
+  "Florida International": {
+   "elo": 1317.4,
+   "elo_before": 1317.4,
+   "record": [
+    5,
+    7
+   ],
+   "talent": -0.4743,
+   "off_ppa": -0.10682,
+   "off_success_rate": -0.03767,
+   "off_explosiveness": -0.04211,
+   "def_ppa": 0.02359,
+   "def_success_rate": 0.00917,
+   "def_explosiveness": -0.0137
+  },
+  "Florida State": {
+   "elo": 1406.9,
+   "elo_before": 1406.9,
+   "record": [
+    5,
+    7
+   ],
+   "talent": 0.9435,
+   "off_ppa": 0.01307,
+   "off_success_rate": 0.01121,
+   "off_explosiveness": 0.01141,
+   "def_ppa": 0.04492,
+   "def_success_rate": -0.00772,
+   "def_explosiveness": 0.06468
+  },
+  "Fresno State": {
+   "elo": 1494.6,
+   "elo_before": 1494.6,
+   "record": [
+    7,
+    6
+   ],
+   "talent": -0.4582,
+   "off_ppa": -0.0071,
+   "off_success_rate": -0.03393,
+   "off_explosiveness": 0.10705,
+   "def_ppa": -0.00901,
+   "def_success_rate": 0.01903,
+   "def_explosiveness": -0.04343
+  },
+  "Georgia": {
+   "elo": 2008.7,
+   "elo_before": 2008.7,
+   "record": [
+    12,
+    1
+   ],
+   "talent": 2.4411,
+   "off_ppa": 0.19481,
+   "off_success_rate": 0.09819,
+   "off_explosiveness": -0.09005,
+   "def_ppa": -0.16081,
+   "def_success_rate": -0.06647,
+   "def_explosiveness": -0.02631
+  },
+  "Georgia Southern": {
+   "elo": 1749.6,
+   "elo_before": 1719.8,
+   "record": [
+    10,
+    4
+   ],
+   "talent": -0.2783,
+   "off_ppa": 0.08609,
+   "off_success_rate": 0.02724,
+   "off_explosiveness": 0.00637,
+   "def_ppa": -0.11327,
+   "def_success_rate": -0.03393,
+   "def_explosiveness": -0.10919
+  },
+  "Georgia State": {
+   "elo": 1339.1,
+   "elo_before": 1339.1,
+   "record": [
+    5,
+    7
+   ],
+   "talent": -0.7225,
+   "off_ppa": 0.04531,
+   "off_success_rate": -0.00762,
+   "off_explosiveness": 0.14851,
+   "def_ppa": 0.06087,
+   "def_success_rate": 0.00899,
+   "def_explosiveness": 0.06006
+  },
+  "Georgia Tech": {
+   "elo": 1411.7,
+   "elo_before": 1411.7,
+   "record": [
+    3,
+    9
+   ],
+   "talent": 0.5862,
+   "off_ppa": 0.02041,
+   "off_success_rate": 0.00561,
+   "off_explosiveness": 0.01318,
+   "def_ppa": 0.11096,
+   "def_success_rate": 0.04356,
+   "def_explosiveness": -0.03501
+  },
+  "Hawai'i": {
+   "elo": 1285.9,
+   "elo_before": 1285.9,
+   "record": [
+    4,
+    8
+   ],
+   "talent": -0.8477,
+   "off_ppa": -0.09743,
+   "off_success_rate": -0.02141,
+   "off_explosiveness": -0.15925,
+   "def_ppa": 0.08458,
+   "def_success_rate": 0.01914,
+   "def_explosiveness": -0.04791
+  },
+  "Houston": {
+   "elo": 1643.5,
+   "elo_before": 1643.5,
+   "record": [
+    9,
+    3
+   ],
+   "talent": 0.1761,
+   "off_ppa": 0.16239,
+   "off_success_rate": 0.08603,
+   "off_explosiveness": -0.07828,
+   "def_ppa": 0.01746,
+   "def_success_rate": 0.00364,
+   "def_explosiveness": 0.01788
+  },
+  "Illinois": {
+   "elo": 1587.0,
+   "elo_before": 1517.5,
+   "record": [
+    7,
+    6
+   ],
+   "talent": 0.2356,
+   "off_ppa": 0.07006,
+   "off_success_rate": 0.04477,
+   "off_explosiveness": 0.06802,
+   "def_ppa": 0.07356,
+   "def_success_rate": 0.02467,
+   "def_explosiveness": -0.02964
+  },
+  "Indiana": {
+   "elo": 1857.1,
+   "elo_before": 1918.1,
+   "record": [
+    11,
+    3
+   ],
+   "talent": 0.4656,
+   "off_ppa": 0.13892,
+   "off_success_rate": 0.01681,
+   "off_explosiveness": 0.06569,
+   "def_ppa": -0.13653,
+   "def_success_rate": -0.06198,
+   "def_explosiveness": 0.02968
+  },
+  "Iowa": {
+   "elo": 1863.0,
+   "elo_before": 1846.9,
+   "record": [
+    11,
+    2
+   ],
+   "talent": 0.3734,
+   "off_ppa": 0.0416,
+   "off_success_rate": 0.03409,
+   "off_explosiveness": -0.10086,
+   "def_ppa": -0.1474,
+   "def_success_rate": -0.04654,
+   "def_explosiveness": -0.14767
+  },
+  "Iowa State": {
+   "elo": 1504.6,
+   "elo_before": 1504.6,
+   "record": [
+    6,
+    6
+   ],
+   "talent": -0.018,
+   "off_ppa": 0.05015,
+   "off_success_rate": -0.00526,
+   "off_explosiveness": 0.08181,
+   "def_ppa": 0.01664,
+   "def_success_rate": 0.01765,
+   "def_explosiveness": 0.00076
+  },
+  "Jacksonville State": {
+   "elo": 1530.9,
+   "elo_before": 1574.9,
+   "record": [
+    10,
+    4
+   ],
+   "talent": -0.5091,
+   "off_ppa": -0.00604,
+   "off_success_rate": 0.02057,
+   "off_explosiveness": -0.05798,
+   "def_ppa": -0.01032,
+   "def_success_rate": 0.0058,
+   "def_explosiveness": -0.07799
+  },
+  "James Madison": {
+   "elo": 1612.4,
+   "elo_before": 1590.7,
+   "record": [
+    10,
+    3
+   ],
+   "talent": -0.616,
+   "off_ppa": 0.08397,
+   "off_success_rate": 0.02679,
+   "off_explosiveness": -0.0094,
+   "def_ppa": -0.03842,
+   "def_success_rate": -0.01579,
+   "def_explosiveness": -0.03151
+  },
+  "Kansas": {
+   "elo": 1464.9,
+   "elo_before": 1464.9,
+   "record": [
+    4,
+    8
+   ],
+   "talent": 0.0921,
+   "off_ppa": 0.02478,
+   "off_success_rate": 0.01151,
+   "off_explosiveness": 0.04978,
+   "def_ppa": -0.05579,
+   "def_success_rate": -0.03294,
+   "def_explosiveness": 0.01545
+  },
+  "Kansas State": {
+   "elo": 1333.0,
+   "elo_before": 1333.0,
+   "record": [
+    4,
+    8
+   ],
+   "talent": 0.3435,
+   "off_ppa": -0.0012,
+   "off_success_rate": 0.0119,
+   "off_explosiveness": -0.04808,
+   "def_ppa": 0.05069,
+   "def_success_rate": -0.02992,
+   "def_explosiveness": 0.17365
+  },
+  "Kennesaw State": {
+   "elo": 1430.1,
+   "elo_before": 1430.1,
+   "record": [
+    6,
+    7
+   ],
+   "talent": -1.2449,
+   "off_ppa": -0.02403,
+   "off_success_rate": -0.01042,
+   "off_explosiveness": -0.08135,
+   "def_ppa": 0.03307,
+   "def_success_rate": 0.02224,
+   "def_explosiveness": -0.06801
+  },
+  "Kent State": {
+   "elo": 1139.6,
+   "elo_before": 1139.6,
+   "record": [
+    3,
+    9
+   ],
+   "talent": -1.0979,
+   "off_ppa": -0.21321,
+   "off_success_rate": -0.0977,
+   "off_explosiveness": 0.0919,
+   "def_ppa": 0.04756,
+   "def_success_rate": 0.02595,
+   "def_explosiveness": -0.00257
+  },
+  "Kentucky": {
+   "elo": 1584.7,
+   "elo_before": 1584.7,
+   "record": [
+    8,
+    4
+   ],
+   "talent": 0.8438,
+   "off_ppa": 0.05986,
+   "off_success_rate": 0.06695,
+   "off_explosiveness": -0.17908,
+   "def_ppa": -0.00696,
+   "def_success_rate": 0.02463,
+   "def_explosiveness": -0.02033
+  },
+  "LSU": {
+   "elo": 1702.9,
+   "elo_before": 1702.9,
+   "record": [
+    7,
+    5
+   ],
+   "talent": 1.9118,
+   "off_ppa": 0.10238,
+   "off_success_rate": 0.06649,
+   "off_explosiveness": -0.03806,
+   "def_ppa": -0.16724,
+   "def_success_rate": -0.07962,
+   "def_explosiveness": -0.01643
+  },
+  "Liberty": {
+   "elo": 1564.6,
+   "elo_before": 1604.7,
+   "record": [
+    11,
+    3
+   ],
+   "talent": -0.2845,
+   "off_ppa": 0.07588,
+   "off_success_rate": 0.06343,
+   "off_explosiveness": -0.07633,
+   "def_ppa": -0.01617,
+   "def_success_rate": -0.01978,
+   "def_explosiveness": 0.06566
+  },
+  "Louisiana": {
+   "elo": 1580.2,
+   "elo_before": 1536.2,
+   "record": [
+    10,
+    3
+   ],
+   "talent": -0.5966,
+   "off_ppa": -0.00578,
+   "off_success_rate": 0.00567,
+   "off_explosiveness": -0.02883,
+   "def_ppa": -0.05937,
+   "def_success_rate": 0.01655,
+   "def_explosiveness": -0.10869
+  },
+  "Louisiana Tech": {
+   "elo": 1535.9,
+   "elo_before": 1535.9,
+   "record": [
+    9,
+    4
+   ],
+   "talent": -0.9493,
+   "off_ppa": 0.04577,
+   "off_success_rate": 0.00753,
+   "off_explosiveness": 0.02127,
+   "def_ppa": -0.0769,
+   "def_success_rate": -0.02108,
+   "def_explosiveness": 0.06781
+  },
+  "Louisville": {
+   "elo": 1690.1,
+   "elo_before": 1690.1,
+   "record": [
+    8,
+    4
+   ],
+   "talent": 0.5003,
+   "off_ppa": 0.12611,
+   "off_success_rate": 0.05515,
+   "off_explosiveness": 0.04343,
+   "def_ppa": -0.08962,
+   "def_success_rate": -0.03967,
+   "def_explosiveness": -0.03023
+  },
+  "Marshall": {
+   "elo": 1471.9,
+   "elo_before": 1414.1,
+   "record": [
+    8,
+    5
+   ],
+   "talent": -0.5689,
+   "off_ppa": -0.06876,
+   "off_success_rate": -0.01376,
+   "off_explosiveness": -0.04194,
+   "def_ppa": 0.10881,
+   "def_success_rate": 0.03711,
+   "def_explosiveness": 0.04478
+  },
+  "Maryland": {
+   "elo": 1377.8,
+   "elo_before": 1377.8,
+   "record": [
+    4,
+    8
+   ],
+   "talent": 0.3506,
+   "off_ppa": -0.01604,
+   "off_success_rate": -0.0143,
+   "off_explosiveness": 0.05316,
+   "def_ppa": -0.01445,
+   "def_success_rate": -0.00284,
+   "def_explosiveness": -0.03847
+  },
+  "Massachusetts": {
+   "elo": 1225.6,
+   "elo_before": 1225.6,
+   "record": [
+    6,
+    6
+   ],
+   "talent": -1.075,
+   "off_ppa": -0.0892,
+   "off_success_rate": -0.0424,
+   "off_explosiveness": -0.03757,
+   "def_ppa": 0.01625,
+   "def_success_rate": 0.01439,
+   "def_explosiveness": -0.07111
+  },
+  "Memphis": {
+   "elo": 1534.0,
+   "elo_before": 1534.0,
+   "record": [
+    8,
+    4
+   ],
+   "talent": -0.0124,
+   "off_ppa": 0.06631,
+   "off_success_rate": 0.03971,
+   "off_explosiveness": 0.02553,
+   "def_ppa": 0.03174,
+   "def_success_rate": -0.00882,
+   "def_explosiveness": 0.14485
+  },
+  "Miami": {
+   "elo": 1883.1,
+   "elo_before": 1867.6,
+   "record": [
+    12,
+    2
+   ],
+   "talent": 1.5746,
+   "off_ppa": 0.23837,
+   "off_success_rate": 0.08972,
+   "off_explosiveness": 0.03785,
+   "def_ppa": -0.03535,
+   "def_success_rate": -0.0219,
+   "def_explosiveness": 0.02568
+  },
+  "Miami (OH)": {
+   "elo": 1570.1,
+   "elo_before": 1534.1,
+   "record": [
+    9,
+    4
+   ],
+   "talent": -0.3726,
+   "off_ppa": 0.0077,
+   "off_success_rate": -0.03451,
+   "off_explosiveness": 0.19134,
+   "def_ppa": 0.02873,
+   "def_success_rate": 0.00612,
+   "def_explosiveness": 0.01684
+  },
+  "Michigan": {
+   "elo": 1534.2,
+   "elo_before": 1534.2,
+   "record": [
+    6,
+    6
+   ],
+   "talent": 1.6046,
+   "off_ppa": -0.05695,
+   "off_success_rate": -0.01657,
+   "off_explosiveness": -0.05543,
+   "def_ppa": -0.10795,
+   "def_success_rate": -0.0445,
+   "def_explosiveness": -0.02056
+  },
+  "Michigan State": {
+   "elo": 1443.2,
+   "elo_before": 1443.2,
+   "record": [
+    4,
+    8
+   ],
+   "talent": 0.0958,
+   "off_ppa": -0.0658,
+   "off_success_rate": 0.00841,
+   "off_explosiveness": -0.1338,
+   "def_ppa": 0.00664,
+   "def_success_rate": -0.00076,
+   "def_explosiveness": 0.01152
+  },
+  "Middle Tennessee": {
+   "elo": 1266.4,
+   "elo_before": 1335.3,
+   "record": [
+    7,
+    6
+   ],
+   "talent": -0.7397,
+   "off_ppa": -0.01628,
+   "off_success_rate": -0.01286,
+   "off_explosiveness": -0.00484,
+   "def_ppa": 0.10738,
+   "def_success_rate": 0.06725,
+   "def_explosiveness": -0.05506
+  },
+  "Minnesota": {
+   "elo": 1397.7,
+   "elo_before": 1466.5,
+   "record": [
+    6,
+    7
+   ],
+   "talent": 0.418,
+   "off_ppa": -0.06914,
+   "off_success_rate": -0.05297,
+   "off_explosiveness": 0.02864,
+   "def_ppa": -0.02239,
+   "def_success_rate": -0.01548,
+   "def_explosiveness": 0.06307
+  },
+  "Mississippi State": {
+   "elo": 1392.0,
+   "elo_before": 1392.0,
+   "record": [
+    5,
+    7
+   ],
+   "talent": 0.9754,
+   "off_ppa": -0.01234,
+   "off_success_rate": 0.01302,
+   "off_explosiveness": -0.026,
+   "def_ppa": 0.03119,
+   "def_success_rate": 0.01614,
+   "def_explosiveness": -0.07007
+  },
+  "Missouri": {
+   "elo": 1653.4,
+   "elo_before": 1653.4,
+   "record": [
+    7,
+    5
+   ],
+   "talent": 1.0036,
+   "off_ppa": 0.0738,
+   "off_success_rate": 0.00054,
+   "off_explosiveness": 0.09163,
+   "def_ppa": -0.06317,
+   "def_success_rate": -0.02738,
+   "def_explosiveness": 0.08113
+  },
+  "Missouri State": {
+   "elo": 1259.2,
+   "elo_before": 1259.2,
+   "record": [
+    4,
+    8
+   ],
+   "talent": -0.8985,
+   "off_ppa": -0.08959,
+   "off_success_rate": -0.03853,
+   "off_explosiveness": -0.023,
+   "def_ppa": 0.13789,
+   "def_success_rate": 0.03813,
+   "def_explosiveness": 0.02968
+  },
+  "NC State": {
+   "elo": 1456.2,
+   "elo_before": 1456.2,
+   "record": [
+    5,
+    7
+   ],
+   "talent": 0.6266,
+   "off_ppa": 0.05211,
+   "off_success_rate": 0.01549,
+   "off_explosiveness": -0.01012,
+   "def_ppa": 0.04701,
+   "def_success_rate": 0.01596,
+   "def_explosiveness": 0.02268
+  },
+  "Navy": {
+   "elo": 1470.7,
+   "elo_before": 1470.7,
+   "record": [
+    5,
+    7
+   ],
+   "talent": -3.5057,
+   "off_ppa": 0.05098,
+   "off_success_rate": 0.03904,
+   "off_explosiveness": -0.05022,
+   "def_ppa": 0.07507,
+   "def_success_rate": 0.00075,
+   "def_explosiveness": 0.12675
+  },
+  "Nebraska": {
+   "elo": 1592.6,
+   "elo_before": 1592.6,
+   "record": [
+    7,
+    5
+   ],
+   "talent": 0.8497,
+   "off_ppa": 0.06464,
+   "off_success_rate": 0.03455,
+   "off_explosiveness": -0.00617,
+   "def_ppa": -0.09684,
+   "def_success_rate": -0.05047,
+   "def_explosiveness": 0.06533
+  },
+  "Nevada": {
+   "elo": 1341.6,
+   "elo_before": 1341.6,
+   "record": [
+    5,
+    7
+   ],
+   "talent": -0.898,
+   "off_ppa": -0.10987,
+   "off_success_rate": -0.06625,
+   "off_explosiveness": 0.06117,
+   "def_ppa": 0.02038,
+   "def_success_rate": -0.00859,
+   "def_explosiveness": -0.05377
+  },
+  "New Mexico": {
+   "elo": 1726.8,
+   "elo_before": 1686.7,
+   "record": [
+    12,
+    2
+   ],
+   "talent": -0.764,
+   "off_ppa": 0.00011,
+   "off_success_rate": -0.00787,
+   "off_explosiveness": 0.07155,
+   "def_ppa": -0.14006,
+   "def_success_rate": -0.07384,
+   "def_explosiveness": 0.16309
+  },
+  "New Mexico State": {
+   "elo": 1165.1,
+   "elo_before": 1165.1,
+   "record": [
+    3,
+    9
+   ],
+   "talent": -1.5575,
+   "off_ppa": -0.15907,
+   "off_success_rate": -0.04207,
+   "off_explosiveness": 0.03969,
+   "def_ppa": 0.07454,
+   "def_success_rate": 0.02418,
+   "def_explosiveness": 0.04088
+  },
+  "North Carolina": {
+   "elo": 1484.9,
+   "elo_before": 1554.5,
+   "record": [
+    6,
+    7
+   ],
+   "talent": 0.7057,
+   "off_ppa": 0.08547,
+   "off_success_rate": 0.05957,
+   "off_explosiveness": -0.04214,
+   "def_ppa": -0.02745,
+   "def_success_rate": 0.02651,
+   "def_explosiveness": -0.1781
+  },
+  "North Dakota State": {
+   "elo": 1532.6,
+   "elo_before": 1532.6,
+   "record": [
+    10,
+    3
+   ],
+   "talent": -1.1512,
+   "off_ppa": -0.02925,
+   "off_success_rate": -0.03336,
+   "off_explosiveness": 0.07365,
+   "def_ppa": -0.13307,
+   "def_success_rate": -0.02485,
+   "def_explosiveness": -0.06604
+  },
+  "North Texas": {
+   "elo": 1607.3,
+   "elo_before": 1607.3,
+   "record": [
+    9,
+    5
+   ],
+   "talent": -0.5146,
+   "off_ppa": 0.11621,
+   "off_success_rate": 0.03415,
+   "off_explosiveness": 0.06364,
+   "def_ppa": -0.00739,
+   "def_success_rate": 0.00395,
+   "def_explosiveness": 0.04874
+  },
+  "Northern Illinois": {
+   "elo": 1065.0,
+   "elo_before": 1065.0,
+   "record": [
+    1,
+    11
+   ],
+   "talent": -0.9967,
+   "off_ppa": -0.14622,
+   "off_success_rate": -0.03458,
+   "off_explosiveness": -0.01548,
+   "def_ppa": 0.19343,
+   "def_success_rate": 0.07938,
+   "def_explosiveness": 0.03104
+  },
+  "Northwestern": {
+   "elo": 1627.0,
+   "elo_before": 1585.6,
+   "record": [
+    8,
+    5
+   ],
+   "talent": 0.1201,
+   "off_ppa": 0.11774,
+   "off_success_rate": 0.04668,
+   "off_explosiveness": 0.01942,
+   "def_ppa": -0.02964,
+   "def_success_rate": 0.02827,
+   "def_explosiveness": -0.12257
+  },
+  "Notre Dame": {
+   "elo": 1906.8,
+   "elo_before": 1906.8,
+   "record": [
+    11,
+    1
+   ],
+   "talent": 2.0684,
+   "off_ppa": 0.2288,
+   "off_success_rate": 0.08137,
+   "off_explosiveness": -0.01034,
+   "def_ppa": -0.18799,
+   "def_success_rate": -0.07314,
+   "def_explosiveness": -0.02426
+  },
+  "Ohio": {
+   "elo": 1468.8,
+   "elo_before": 1468.8,
+   "record": [
+    8,
+    4
+   ],
+   "talent": -1.0978,
+   "off_ppa": 0.0225,
+   "off_success_rate": 0.0138,
+   "off_explosiveness": -0.08322,
+   "def_ppa": 0.05394,
+   "def_success_rate": 0.02398,
+   "def_explosiveness": -0.00278
+  },
+  "Ohio State": {
+   "elo": 1756.7,
+   "elo_before": 1756.7,
+   "record": [
+    8,
+    4
+   ],
+   "talent": 2.1511,
+   "off_ppa": 0.17025,
+   "off_success_rate": 0.0818,
+   "off_explosiveness": 0.03122,
+   "def_ppa": -0.09651,
+   "def_success_rate": -0.06074,
+   "def_explosiveness": 0.07815
+  },
+  "Oklahoma": {
+   "elo": 1743.5,
+   "elo_before": 1743.5,
+   "record": [
+    8,
+    4
+   ],
+   "talent": 1.3185,
+   "off_ppa": 0.00022,
+   "off_success_rate": 0.01321,
+   "off_explosiveness": -0.1245,
+   "def_ppa": -0.16698,
+   "def_success_rate": -0.06876,
+   "def_explosiveness": 0.04222
+  },
+  "Oklahoma State": {
+   "elo": 1593.4,
+   "elo_before": 1593.4,
+   "record": [
+    8,
+    4
+   ],
+   "talent": 0.0051,
+   "off_ppa": 0.12171,
+   "off_success_rate": 0.07314,
+   "off_explosiveness": -0.04761,
+   "def_ppa": 0.00363,
+   "def_success_rate": -0.00763,
+   "def_explosiveness": 0.09622
+  },
+  "Old Dominion": {
+   "elo": 1265.1,
+   "elo_before": 1265.1,
+   "record": [
+    3,
+    9
+   ],
+   "talent": -0.9402,
+   "off_ppa": -0.22495,
+   "off_success_rate": -0.07175,
+   "off_explosiveness": 0.01338,
+   "def_ppa": -0.06692,
+   "def_success_rate": -0.01469,
+   "def_explosiveness": -0.10197
+  },
+  "Ole Miss": {
+   "elo": 1697.4,
+   "elo_before": 1697.4,
+   "record": [
+    8,
+    4
+   ],
+   "talent": 1.573,
+   "off_ppa": 0.16737,
+   "off_success_rate": 0.08375,
+   "off_explosiveness": -0.01746,
+   "def_ppa": 0.00436,
+   "def_success_rate": -0.0182,
+   "def_explosiveness": 0.1157
+  },
+  "Oregon": {
+   "elo": 1761.0,
+   "elo_before": 1761.0,
+   "record": [
+    8,
+    4
+   ],
+   "talent": 2.2987,
+   "off_ppa": 0.05239,
+   "off_success_rate": 0.00579,
+   "off_explosiveness": 0.01553,
+   "def_ppa": -0.12819,
+   "def_success_rate": -0.06753,
+   "def_explosiveness": 0.03728
+  },
+  "Oregon State": {
+   "elo": 1488.1,
+   "elo_before": 1537.3,
+   "record": [
+    7,
+    6
+   ],
+   "talent": -0.2665,
+   "off_ppa": 0.093,
+   "off_success_rate": 0.04201,
+   "off_explosiveness": 0.02648,
+   "def_ppa": 0.04727,
+   "def_success_rate": 0.01998,
+   "def_explosiveness": -0.04605
+  },
+  "Penn State": {
+   "elo": 1619.2,
+   "elo_before": 1619.2,
+   "record": [
+    7,
+    5
+   ],
+   "talent": 0.751,
+   "off_ppa": 0.04364,
+   "off_success_rate": -0.01835,
+   "off_explosiveness": 0.06333,
+   "def_ppa": -0.04336,
+   "def_success_rate": -0.03282,
+   "def_explosiveness": 0.02879
+  },
+  "Pittsburgh": {
+   "elo": 1349.1,
+   "elo_before": 1370.8,
+   "record": [
+    6,
+    7
+   ],
+   "talent": 0.0222,
+   "off_ppa": -0.08886,
+   "off_success_rate": -0.03631,
+   "off_explosiveness": -0.00712,
+   "def_ppa": -0.09895,
+   "def_success_rate": -0.06309,
+   "def_explosiveness": 0.14567
+  },
+  "Purdue": {
+   "elo": 1310.2,
+   "elo_before": 1310.2,
+   "record": [
+    3,
+    9
+   ],
+   "talent": 0.1938,
+   "off_ppa": 0.07383,
+   "off_success_rate": 0.01534,
+   "off_explosiveness": 0.07082,
+   "def_ppa": 0.13426,
+   "def_success_rate": 0.04759,
+   "def_explosiveness": 0.11023
+  },
+  "Rice": {
+   "elo": 1201.6,
+   "elo_before": 1201.6,
+   "record": [
+    2,
+    10
+   ],
+   "talent": -0.6043,
+   "off_ppa": -0.08754,
+   "off_success_rate": -0.01674,
+   "off_explosiveness": -0.05821,
+   "def_ppa": 0.07247,
+   "def_success_rate": 0.01756,
+   "def_explosiveness": 0.0656
+  },
+  "Rutgers": {
+   "elo": 1292.0,
+   "elo_before": 1292.0,
+   "record": [
+    3,
+    9
+   ],
+   "talent": 0.2726,
+   "off_ppa": -0.01491,
+   "off_success_rate": -0.01054,
+   "off_explosiveness": 0.15491,
+   "def_ppa": 0.12185,
+   "def_success_rate": 0.05466,
+   "def_explosiveness": 0.02336
+  },
+  "SMU": {
+   "elo": 1581.7,
+   "elo_before": 1581.7,
+   "record": [
+    7,
+    5
+   ],
+   "talent": 0.6808,
+   "off_ppa": 0.06731,
+   "off_success_rate": 0.04867,
+   "off_explosiveness": 0.00793,
+   "def_ppa": 0.03999,
+   "def_success_rate": 0.01109,
+   "def_explosiveness": -0.00739
+  },
+  "Sacramento State": {
+   "elo": 1133.1,
+   "elo_before": 1133.1,
+   "record": [
+    2,
+    10
+   ],
+   "talent": -0.8139,
+   "off_ppa": -0.21415,
+   "off_success_rate": -0.07784,
+   "off_explosiveness": -0.09974,
+   "def_ppa": 0.06239,
+   "def_success_rate": 0.01547,
+   "def_explosiveness": 0.08199
+  },
+  "Sam Houston": {
+   "elo": 1049.1,
+   "elo_before": 1049.1,
+   "record": [
+    1,
+    11
+   ],
+   "talent": -0.865,
+   "off_ppa": -0.17101,
+   "off_success_rate": -0.06449,
+   "off_explosiveness": 0.05707,
+   "def_ppa": 0.03241,
+   "def_success_rate": 0.00968,
+   "def_explosiveness": 0.00939
+  },
+  "San Diego State": {
+   "elo": 1387.0,
+   "elo_before": 1423.6,
+   "record": [
+    6,
+    8
+   ],
+   "talent": -0.4621,
+   "off_ppa": -0.06557,
+   "off_success_rate": -0.04826,
+   "off_explosiveness": 0.06298,
+   "def_ppa": 0.0005,
+   "def_success_rate": 0.04278,
+   "def_explosiveness": -0.13912
+  },
+  "San Jos\u00e9 State": {
+   "elo": 1247.7,
+   "elo_before": 1247.7,
+   "record": [
+    5,
+    8
+   ],
+   "talent": -0.7562,
+   "off_ppa": -0.10565,
+   "off_success_rate": -0.07127,
+   "off_explosiveness": -0.02299,
+   "def_ppa": 0.01403,
+   "def_success_rate": 0.03962,
+   "def_explosiveness": -0.09543
+  },
+  "South Alabama": {
+   "elo": 1376.9,
+   "elo_before": 1376.9,
+   "record": [
+    7,
+    6
+   ],
+   "talent": -0.7258,
+   "off_ppa": 0.0046,
+   "off_success_rate": -0.0344,
+   "off_explosiveness": 0.14084,
+   "def_ppa": 0.13665,
+   "def_success_rate": 0.05955,
+   "def_explosiveness": 0.08406
+  },
+  "South Carolina": {
+   "elo": 1548.4,
+   "elo_before": 1548.4,
+   "record": [
+    6,
+    6
+   ],
+   "talent": 1.4048,
+   "off_ppa": 0.05022,
+   "off_success_rate": 0.00947,
+   "off_explosiveness": 0.04663,
+   "def_ppa": 0.0435,
+   "def_success_rate": -0.00597,
+   "def_explosiveness": 0.01895
+  },
+  "South Florida": {
+   "elo": 1493.3,
+   "elo_before": 1493.3,
+   "record": [
+    7,
+    5
+   ],
+   "talent": 0.2341,
+   "off_ppa": -0.04935,
+   "off_success_rate": -0.00029,
+   "off_explosiveness": -0.11565,
+   "def_ppa": 0.04176,
+   "def_success_rate": 0.02488,
+   "def_explosiveness": -0.07161
+  },
+  "Southern Miss": {
+   "elo": 1339.0,
+   "elo_before": 1339.0,
+   "record": [
+    4,
+    8
+   ],
+   "talent": -0.5106,
+   "off_ppa": -0.1074,
+   "off_success_rate": -0.03593,
+   "off_explosiveness": 0.04843,
+   "def_ppa": 0.08368,
+   "def_success_rate": 0.03813,
+   "def_explosiveness": -0.03485
+  },
+  "Stanford": {
+   "elo": 1620.9,
+   "elo_before": 1571.7,
+   "record": [
+    8,
+    5
+   ],
+   "talent": 0.2488,
+   "off_ppa": 0.03403,
+   "off_success_rate": -0.01079,
+   "off_explosiveness": 0.05048,
+   "def_ppa": 0.09469,
+   "def_success_rate": 0.02676,
+   "def_explosiveness": 0.08274
+  },
+  "Syracuse": {
+   "elo": 1351.2,
+   "elo_before": 1351.2,
+   "record": [
+    5,
+    7
+   ],
+   "talent": 0.5418,
+   "off_ppa": -0.00535,
+   "off_success_rate": 0.00925,
+   "off_explosiveness": 0.01686,
+   "def_ppa": 0.0392,
+   "def_success_rate": -0.00347,
+   "def_explosiveness": 0.06297
+  },
+  "TCU": {
+   "elo": 1539.4,
+   "elo_before": 1539.4,
+   "record": [
+    5,
+    7
+   ],
+   "talent": 0.4327,
+   "off_ppa": -0.04936,
+   "off_success_rate": -0.01071,
+   "off_explosiveness": -0.01251,
+   "def_ppa": -0.10729,
+   "def_success_rate": -0.05145,
+   "def_explosiveness": -0.04137
+  },
+  "Temple": {
+   "elo": 1234.9,
+   "elo_before": 1234.9,
+   "record": [
+    3,
+    9
+   ],
+   "talent": -0.3012,
+   "off_ppa": -0.00801,
+   "off_success_rate": -0.0137,
+   "off_explosiveness": -0.00068,
+   "def_ppa": 0.10158,
+   "def_success_rate": 0.0673,
+   "def_explosiveness": -0.07453
+  },
+  "Tennessee": {
+   "elo": 1823.5,
+   "elo_before": 1839.6,
+   "record": [
+    10,
+    3
+   ],
+   "talent": 1.5743,
+   "off_ppa": 0.01394,
+   "off_success_rate": 0.02445,
+   "off_explosiveness": -0.13417,
+   "def_ppa": -0.21816,
+   "def_success_rate": -0.06734,
+   "def_explosiveness": -0.08936
+  },
+  "Texas": {
+   "elo": 1872.9,
+   "elo_before": 1838.9,
+   "record": [
+    11,
+    3
+   ],
+   "talent": 2.3049,
+   "off_ppa": -0.00281,
+   "off_success_rate": 0.02402,
+   "off_explosiveness": -0.068,
+   "def_ppa": -0.16511,
+   "def_success_rate": -0.09581,
+   "def_explosiveness": -0.07482
+  },
+  "Texas A&M": {
+   "elo": 1475.2,
+   "elo_before": 1475.2,
+   "record": [
+    4,
+    8
+   ],
+   "talent": 1.9209,
+   "off_ppa": -0.06571,
+   "off_success_rate": -0.01037,
+   "off_explosiveness": -0.11064,
+   "def_ppa": -0.0537,
+   "def_success_rate": -0.04045,
+   "def_explosiveness": -0.00278
+  },
+  "Texas State": {
+   "elo": 1637.7,
+   "elo_before": 1570.6,
+   "record": [
+    8,
+    5
+   ],
+   "talent": -0.3473,
+   "off_ppa": 0.13922,
+   "off_success_rate": 0.06434,
+   "off_explosiveness": 0.01478,
+   "def_ppa": 0.03367,
+   "def_success_rate": 0.01662,
+   "def_explosiveness": 0.00384
+  },
+  "Texas Tech": {
+   "elo": 1813.2,
+   "elo_before": 1828.7,
+   "record": [
+    11,
+    3
+   ],
+   "talent": 0.7057,
+   "off_ppa": 0.05454,
+   "off_success_rate": 0.00781,
+   "off_explosiveness": 0.08511,
+   "def_ppa": -0.14349,
+   "def_success_rate": -0.05977,
+   "def_explosiveness": 0.07107
+  },
+  "Toledo": {
+   "elo": 1586.2,
+   "elo_before": 1616.0,
+   "record": [
+    11,
+    3
+   ],
+   "talent": -0.8518,
+   "off_ppa": -0.02903,
+   "off_success_rate": -0.0311,
+   "off_explosiveness": 0.0286,
+   "def_ppa": -0.07517,
+   "def_success_rate": -0.04317,
+   "def_explosiveness": 0.15307
+  },
+  "Troy": {
+   "elo": 1227.7,
+   "elo_before": 1227.7,
+   "record": [
+    4,
+    8
+   ],
+   "talent": -0.558,
+   "off_ppa": -0.14721,
+   "off_success_rate": -0.06329,
+   "off_explosiveness": -0.00073,
+   "def_ppa": 0.01723,
+   "def_success_rate": -0.0023,
+   "def_explosiveness": 0.0388
+  },
+  "Tulane": {
+   "elo": 1377.0,
+   "elo_before": 1419.5,
+   "record": [
+    6,
+    7
+   ],
+   "talent": -0.0507,
+   "off_ppa": -0.05335,
+   "off_success_rate": -0.062,
+   "off_explosiveness": 0.15547,
+   "def_ppa": 0.01874,
+   "def_success_rate": 0.01801,
+   "def_explosiveness": -0.04166
+  },
+  "Tulsa": {
+   "elo": 1570.8,
+   "elo_before": 1570.8,
+   "record": [
+    8,
+    5
+   ],
+   "talent": -0.3618,
+   "off_ppa": 0.02312,
+   "off_success_rate": -0.0191,
+   "off_explosiveness": 0.05756,
+   "def_ppa": -0.04187,
+   "def_success_rate": -0.03521,
+   "def_explosiveness": 0.05549
+  },
+  "UAB": {
+   "elo": 1418.8,
+   "elo_before": 1418.8,
+   "record": [
+    6,
+    6
+   ],
+   "talent": -0.4844,
+   "off_ppa": -0.13429,
+   "off_success_rate": -0.03828,
+   "off_explosiveness": -0.0586,
+   "def_ppa": -0.08165,
+   "def_success_rate": -0.0161,
+   "def_explosiveness": -0.15828
+  },
+  "UCF": {
+   "elo": 1502.0,
+   "elo_before": 1433.3,
+   "record": [
+    7,
+    6
+   ],
+   "talent": 0.001,
+   "off_ppa": 0.00266,
+   "off_success_rate": 0.01107,
+   "off_explosiveness": -0.0352,
+   "def_ppa": -0.04228,
+   "def_success_rate": 0.00489,
+   "def_explosiveness": -0.1192
+  },
+  "UCLA": {
+   "elo": 1630.4,
+   "elo_before": 1630.4,
+   "record": [
+    10,
+    3
+   ],
+   "talent": 0.754,
+   "off_ppa": -0.00408,
+   "off_success_rate": 0.01865,
+   "off_explosiveness": -0.04739,
+   "def_ppa": -0.18612,
+   "def_success_rate": -0.04921,
+   "def_explosiveness": -0.10614
+  },
+  "UConn": {
+   "elo": 1658.8,
+   "elo_before": 1658.8,
+   "record": [
+    8,
+    5
+   ],
+   "talent": -0.1431,
+   "off_ppa": 0.06058,
+   "off_success_rate": 0.01327,
+   "off_explosiveness": 0.1283,
+   "def_ppa": 0.01427,
+   "def_success_rate": 0.02072,
+   "def_explosiveness": -0.09831
+  },
+  "UL Monroe": {
+   "elo": 1131.2,
+   "elo_before": 1131.2,
+   "record": [
+    2,
+    10
+   ],
+   "talent": -1.2255,
+   "off_ppa": -0.13961,
+   "off_success_rate": -0.02474,
+   "off_explosiveness": -0.13665,
+   "def_ppa": 0.11812,
+   "def_success_rate": 0.04682,
+   "def_explosiveness": -0.09228
+  },
+  "UNLV": {
+   "elo": 1598.9,
+   "elo_before": 1562.2,
+   "record": [
+    9,
+    4
+   ],
+   "talent": 0.1769,
+   "off_ppa": 0.01057,
+   "off_success_rate": -0.01889,
+   "off_explosiveness": 0.07602,
+   "def_ppa": 0.02294,
+   "def_success_rate": 0.00061,
+   "def_explosiveness": 0.08937
+  },
+  "USC": {
+   "elo": 1809.5,
+   "elo_before": 1809.5,
+   "record": [
+    9,
+    3
+   ],
+   "talent": 1.6707,
+   "off_ppa": 0.15646,
+   "off_success_rate": 0.09641,
+   "off_explosiveness": -0.06372,
+   "def_ppa": -0.02536,
+   "def_success_rate": -0.00861,
+   "def_explosiveness": -0.03078
+  },
+  "UTEP": {
+   "elo": 1008.3,
+   "elo_before": 1008.3,
+   "record": [
+    1,
+    11
+   ],
+   "talent": -0.6347,
+   "off_ppa": -0.18474,
+   "off_success_rate": -0.08294,
+   "off_explosiveness": 0.10783,
+   "def_ppa": 0.14664,
+   "def_success_rate": 0.06241,
+   "def_explosiveness": 0.02971
+  },
+  "UTSA": {
+   "elo": 1588.8,
+   "elo_before": 1690.7,
+   "record": [
+    11,
+    3
+   ],
+   "talent": -0.1191,
+   "off_ppa": 0.01681,
+   "off_success_rate": -0.00678,
+   "off_explosiveness": -0.00343,
+   "def_ppa": -0.0071,
+   "def_success_rate": -0.0198,
+   "def_explosiveness": 0.01908
+  },
+  "Utah": {
+   "elo": 1923.7,
+   "elo_before": 1923.7,
+   "record": [
+    13,
+    0
+   ],
+   "talent": 0.1746,
+   "off_ppa": 0.17806,
+   "off_success_rate": 0.06914,
+   "off_explosiveness": 0.09176,
+   "def_ppa": -0.08234,
+   "def_success_rate": -0.05134,
+   "def_explosiveness": 0.09122
+  },
+  "Utah State": {
+   "elo": 1427.6,
+   "elo_before": 1427.6,
+   "record": [
+    5,
+    7
+   ],
+   "talent": -0.9422,
+   "off_ppa": -0.11934,
+   "off_success_rate": -0.04879,
+   "off_explosiveness": -0.02227,
+   "def_ppa": -0.05891,
+   "def_success_rate": -0.01034,
+   "def_explosiveness": -0.08272
+  },
+  "Vanderbilt": {
+   "elo": 1440.9,
+   "elo_before": 1440.9,
+   "record": [
+    4,
+    8
+   ],
+   "talent": 0.4077,
+   "off_ppa": -0.06994,
+   "off_success_rate": -0.04298,
+   "off_explosiveness": 0.07353,
+   "def_ppa": -0.03566,
+   "def_success_rate": -0.00626,
+   "def_explosiveness": -0.0411
+  },
+  "Virginia": {
+   "elo": 1563.4,
+   "elo_before": 1604.9,
+   "record": [
+    7,
+    6
+   ],
+   "talent": 0.2074,
+   "off_ppa": 0.0107,
+   "off_success_rate": 0.00995,
+   "off_explosiveness": -0.14067,
+   "def_ppa": -0.05386,
+   "def_success_rate": -0.032,
+   "def_explosiveness": -0.01896
+  },
+  "Virginia Tech": {
+   "elo": 1357.3,
+   "elo_before": 1391.6,
+   "record": [
+    6,
+    7
+   ],
+   "talent": 0.7148,
+   "off_ppa": -0.0051,
+   "off_success_rate": -0.00397,
+   "off_explosiveness": 0.06566,
+   "def_ppa": 0.0239,
+   "def_success_rate": 0.00565,
+   "def_explosiveness": -0.02414
+  },
+  "Wake Forest": {
+   "elo": 1883.4,
+   "elo_before": 1883.4,
+   "record": [
+    12,
+    1
+   ],
+   "talent": 0.0653,
+   "off_ppa": 0.21668,
+   "off_success_rate": 0.07885,
+   "off_explosiveness": 0.04182,
+   "def_ppa": -0.12921,
+   "def_success_rate": -0.04278,
+   "def_explosiveness": -0.1012
+  },
+  "Washington": {
+   "elo": 1781.0,
+   "elo_before": 1759.2,
+   "record": [
+    9,
+    4
+   ],
+   "talent": 0.7774,
+   "off_ppa": 0.0345,
+   "off_success_rate": 0.00749,
+   "off_explosiveness": -0.009,
+   "def_ppa": -0.07457,
+   "def_success_rate": -0.0237,
+   "def_explosiveness": 0.00357
+  },
+  "Washington State": {
+   "elo": 1391.3,
+   "elo_before": 1391.3,
+   "record": [
+    3,
+    9
+   ],
+   "talent": -0.307,
+   "off_ppa": -0.09696,
+   "off_success_rate": -0.03507,
+   "off_explosiveness": -0.07846,
+   "def_ppa": 0.01402,
+   "def_success_rate": -0.0041,
+   "def_explosiveness": 0.0542
+  },
+  "West Virginia": {
+   "elo": 1375.6,
+   "elo_before": 1375.6,
+   "record": [
+    5,
+    7
+   ],
+   "talent": 0.262,
+   "off_ppa": 0.06963,
+   "off_success_rate": 0.00546,
+   "off_explosiveness": 0.02407,
+   "def_ppa": 0.13662,
+   "def_success_rate": 0.03099,
+   "def_explosiveness": 0.09339
+  },
+  "Western Kentucky": {
+   "elo": 1308.4,
+   "elo_before": 1308.4,
+   "record": [
+    4,
+    8
+   ],
+   "talent": -0.4451,
+   "off_ppa": -0.07653,
+   "off_success_rate": -0.01608,
+   "off_explosiveness": -0.03007,
+   "def_ppa": 0.07315,
+   "def_success_rate": 0.0238,
+   "def_explosiveness": 0.06333
+  },
+  "Western Michigan": {
+   "elo": 1461.2,
+   "elo_before": 1528.3,
+   "record": [
+    8,
+    5
+   ],
+   "talent": -0.7345,
+   "off_ppa": -0.02853,
+   "off_success_rate": -0.00312,
+   "off_explosiveness": -0.08675,
+   "def_ppa": 0.05774,
+   "def_success_rate": 0.03783,
+   "def_explosiveness": -0.03985
+  },
+  "Wisconsin": {
+   "elo": 1636.2,
+   "elo_before": 1636.2,
+   "record": [
+    8,
+    4
+   ],
+   "talent": 0.7042,
+   "off_ppa": 0.02507,
+   "off_success_rate": -0.014,
+   "off_explosiveness": 0.09802,
+   "def_ppa": -0.12582,
+   "def_success_rate": -0.04102,
+   "def_explosiveness": -0.15183
+  },
+  "Wyoming": {
+   "elo": 1472.1,
+   "elo_before": 1429.7,
+   "record": [
+    8,
+    5
+   ],
+   "talent": -1.0577,
+   "off_ppa": -0.0484,
+   "off_success_rate": -0.00099,
+   "off_explosiveness": -0.14407,
+   "def_ppa": 0.04939,
+   "def_success_rate": 0.03373,
+   "def_explosiveness": -0.08727
+  }
+ },
+ "models": {
+  "home_advantage": 55,
+  "points_per_elo": 0.0548071424687395,
+  "ridge": {
+   "weights": {
+    "home_field": 0.8498718071288963,
+    "elo_diff": 0.034356224768974736,
+    "talent_diff": 3.5616255740750704,
+    "rest_diff": 0.14924437846517347,
+    "off_ppa_diff": 5.410781406024858,
+    "off_success_rate_diff": 55.03353483126652,
+    "off_explosiveness_diff": 1.1500765594780975,
+    "def_ppa_diff": 6.472589296580191,
+    "def_success_rate_diff": -66.32072259671604,
+    "def_explosiveness_diff": -7.806381821851593
+   },
+   "error_sd": 16.459682898056823,
+   "trained_on": [
+    2015,
+    2025
+   ]
+  },
+  "metrics": [
+   "ppa",
+   "success_rate",
+   "explosiveness"
+  ]
+ },
+ "performance": {
+  "seasons": [
+   2021,
+   2024
+  ],
+  "holdout": 2025,
+  "backtest": [
+   {
+    "group": "all",
+    "forecast": "Elo",
+    "games": 3136,
+    "log_loss": 0.5704,
+    "brier": 0.1945,
+    "accuracy": 0.6939,
+    "margin_mae": 13.3416
+   },
+   {
+    "group": "all",
+    "forecast": "ridge",
+    "games": 3136,
+    "log_loss": 0.5572,
+    "brier": 0.1896,
+    "accuracy": 0.7018,
+    "margin_mae": 12.9414
+   },
+   {
+    "group": "all",
+    "forecast": "boosting",
+    "games": 3136,
+    "log_loss": 0.5548,
+    "brier": 0.1887,
+    "accuracy": 0.706,
+    "margin_mae": 12.9276
+   },
+   {
+    "group": "all",
+    "forecast": "Vegas",
+    "games": 3136,
+    "log_loss": 0.5301,
+    "brier": 0.1788,
+    "accuracy": 0.7226,
+    "margin_mae": 12.1849
+   },
+   {
+    "group": "November on",
+    "forecast": "Elo",
+    "games": 1234,
+    "log_loss": 0.5722,
+    "brier": 0.1957,
+    "accuracy": 0.6912,
+    "margin_mae": 13.15
+   },
+   {
+    "group": "November on",
+    "forecast": "ridge",
+    "games": 1234,
+    "log_loss": 0.5742,
+    "brier": 0.1972,
+    "accuracy": 0.6848,
+    "margin_mae": 13.0037
+   },
+   {
+    "group": "November on",
+    "forecast": "boosting",
+    "games": 1234,
+    "log_loss": 0.5723,
+    "brier": 0.1961,
+    "accuracy": 0.6856,
+    "margin_mae": 13.0077
+   },
+   {
+    "group": "November on",
+    "forecast": "Vegas",
+    "games": 1234,
+    "log_loss": 0.5516,
+    "brier": 0.1872,
+    "accuracy": 0.705,
+    "margin_mae": 12.2972
+   },
+   {
+    "group": "playoff",
+    "forecast": "Elo",
+    "games": 20,
+    "log_loss": 0.5804,
+    "brier": 0.1956,
+    "accuracy": 0.75,
+    "margin_mae": 14.1306
+   },
+   {
+    "group": "playoff",
+    "forecast": "ridge",
+    "games": 20,
+    "log_loss": 0.5103,
+    "brier": 0.1631,
+    "accuracy": 0.8,
+    "margin_mae": 11.3453
+   },
+   {
+    "group": "playoff",
+    "forecast": "boosting",
+    "games": 20,
+    "log_loss": 0.5251,
+    "brier": 0.1669,
+    "accuracy": 0.85,
+    "margin_mae": 11.7441
+   },
+   {
+    "group": "playoff",
+    "forecast": "Vegas",
+    "games": 20,
+    "log_loss": 0.4813,
+    "brier": 0.1515,
+    "accuracy": 0.85,
+    "margin_mae": 11.2875
+   }
+  ],
+  "final_test": [
+   {
+    "group": "all",
+    "forecast": "Elo",
+    "games": 808,
+    "log_loss": 0.5474,
+    "brier": 0.186,
+    "accuracy": 0.7141,
+    "margin_mae": 13.0701
+   },
+   {
+    "group": "all",
+    "forecast": "ridge",
+    "games": 808,
+    "log_loss": 0.5496,
+    "brier": 0.1869,
+    "accuracy": 0.7166,
+    "margin_mae": 12.6865
+   },
+   {
+    "group": "all",
+    "forecast": "Vegas",
+    "games": 808,
+    "log_loss": 0.5186,
+    "brier": 0.1752,
+    "accuracy": 0.7364,
+    "margin_mae": 11.814
+   },
+   {
+    "group": "November on",
+    "forecast": "Elo",
+    "games": 336,
+    "log_loss": 0.5486,
+    "brier": 0.1872,
+    "accuracy": 0.7054,
+    "margin_mae": 12.859
+   },
+   {
+    "group": "November on",
+    "forecast": "ridge",
+    "games": 336,
+    "log_loss": 0.5693,
+    "brier": 0.1958,
+    "accuracy": 0.6845,
+    "margin_mae": 12.7989
+   },
+   {
+    "group": "November on",
+    "forecast": "Vegas",
+    "games": 336,
+    "log_loss": 0.5291,
+    "brier": 0.179,
+    "accuracy": 0.7202,
+    "margin_mae": 11.9301
+   },
+   {
+    "group": "playoff",
+    "forecast": "Elo",
+    "games": 11,
+    "log_loss": 0.6666,
+    "brier": 0.2388,
+    "accuracy": 0.4545,
+    "margin_mae": 15.0993
+   },
+   {
+    "group": "playoff",
+    "forecast": "ridge",
+    "games": 11,
+    "log_loss": 0.7255,
+    "brier": 0.2689,
+    "accuracy": 0.5455,
+    "margin_mae": 16.0514
+   },
+   {
+    "group": "playoff",
+    "forecast": "Vegas",
+    "games": 11,
+    "log_loss": 0.6131,
+    "brier": 0.2186,
+    "accuracy": 0.5455,
+    "margin_mae": 14.0227
+   }
+  ],
+  "calibration": {
+   "Elo": [
+    {
+     "games": 805,
+     "predicted": 0.5522,
+     "actual": 0.5453
+    },
+    {
+     "games": 708,
+     "predicted": 0.6498,
+     "actual": 0.5975
+    },
+    {
+     "games": 722,
+     "predicted": 0.7487,
+     "actual": 0.7396
+    },
+    {
+     "games": 591,
+     "predicted": 0.8504,
+     "actual": 0.8477
+    },
+    {
+     "games": 310,
+     "predicted": 0.9357,
+     "actual": 0.9
+    }
+   ],
+   "ridge": [
+    {
+     "games": 813,
+     "predicted": 0.5488,
+     "actual": 0.5301
+    },
+    {
+     "games": 799,
+     "predicted": 0.6474,
+     "actual": 0.6345
+    },
+    {
+     "games": 647,
+     "predicted": 0.751,
+     "actual": 0.7527
+    },
+    {
+     "games": 508,
+     "predicted": 0.8477,
+     "actual": 0.8445
+    },
+    {
+     "games": 369,
+     "predicted": 0.9426,
+     "actual": 0.9404
+    }
+   ]
+  }
+ },
+ "track_record": {
+  "games": [
+   {
+    "round": "quarterfinal",
+    "kickoff": "2026-12-31T00:30:00+00:00",
+    "forecast_at": "2026-12-29T17:34:45+00:00",
+    "home": "Utah",
+    "away": "Miami",
+    "home_probability": 0.5582,
+    "score": null
+   },
+   {
+    "round": "quarterfinal",
+    "kickoff": "2027-01-01T17:00:00+00:00",
+    "forecast_at": "2026-12-29T17:34:45+00:00",
+    "home": "Notre Dame",
+    "away": "Iowa",
+    "home_probability": 0.5628,
+    "score": null
+   },
+   {
+    "round": "quarterfinal",
+    "kickoff": "2027-01-01T21:00:00+00:00",
+    "forecast_at": "2026-12-29T17:34:45+00:00",
+    "home": "Georgia",
+    "away": "BYU",
+    "home_probability": 0.7206,
+    "score": null
+   },
+   {
+    "round": "quarterfinal",
+    "kickoff": "2027-01-02T01:00:00+00:00",
+    "forecast_at": "2026-12-29T17:34:45+00:00",
+    "home": "Wake Forest",
+    "away": "Texas",
+    "home_probability": 0.5152,
+    "score": null
+   }
+  ],
+  "summary": null
+ },
+ "training_games": 9887
+}

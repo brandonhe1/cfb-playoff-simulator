@@ -3,8 +3,8 @@
 Given the selected playoff field, estimate each team's chance of reaching every
 round and winning the title.
 
-**Status:** data pipeline, Elo baseline, margin models and playoff simulator built. The
-website is next.
+**Status:** data pipeline, Elo baseline, margin models, playoff simulator and website
+built. Automatic updates are next.
 
 ## Setup
 
@@ -136,8 +136,37 @@ is at most about one percentage point either way.
 It does not account for injuries, opt-outs, matchup styles or crowd advantages at
 neutral-site bowls. Bracket formats are in `config/seasons/`; add one file per season.
 
+## Website
+
+Plain HTML, CSS and JavaScript in `web/`, with no build step or outside libraries. It
+shows the saved odds, lets visitors run the simulator with their own picks, compares any
+two teams, and reports how accurate the models have been.
+
+```bash
+python -m cfb_sim.export                       # write web/data/site.json
+python -m http.server 8000 --directory web     # view at http://localhost:8000
+```
+
+Title odds on the site are read from `predictions/`, not recalculated. The export stops if
+a playoff game has finished since the last saved odds. Pushing changes in `web/` to `main`
+publishes the site through GitHub Pages.
+
+To update after a round:
+
+```bash
+python -m cfb_sim.data.pipeline
+python -m cfb_sim.features.build
+python -m cfb_sim.forecast          # skip after the championship
+python -m cfb_sim.simulation.run
+python -m cfb_sim.export
+```
+
 ## Tests
 
 ```bash
 pytest
+node --test web/tests/*.test.js     # needs Node.js; also runs on GitHub
 ```
+
+The browser repeats the simulator and model math in JavaScript. Its tests compare the
+answers with Python's, which are saved by `web/tests/make_reference.py`.

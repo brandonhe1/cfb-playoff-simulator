@@ -17,7 +17,7 @@ from cfb_sim.features.efficiency import METRICS, fit_ratings, offense_rows
 from cfb_sim.models.elo import FCS, EloParams, run_elo
 from cfb_sim.models.margin import MarginModel
 from cfb_sim.simulation.bracket import load_bracket
-from cfb_sim.simulation.run import as_known_at, decided_games, playoff_odds
+from cfb_sim.simulation.run import as_known_at, decided_games, missing_results, playoff_odds
 
 OUTPUT = ROOT / "web" / "data" / "site.json"
 ODDS = ["reach_quarterfinal", "reach_semifinal", "reach_final", "win_title"]
@@ -186,11 +186,11 @@ def build(season: int, config: dict, folder: Path) -> dict:
         raise SystemExit("No saved title odds. Run: python -m cfb_sim.simulation.run")
     latest = saved[-1]
     made = pd.Timestamp(latest["forecast_at"].iloc[0])
-    finished = games[games["game_type"].eq("playoff") & games["season"].eq(season)]
-    finished = finished[finished["home_margin"].notna()]
-    if (finished["kickoff"] > made).any():
-        raise SystemExit("A playoff game has finished since the last saved title odds. Run: "
-                         "python -m cfb_sim.simulation.run")  # fmt: skip
+    if missing := missing_results(latest, games[games["season"].eq(season)]):
+        raise SystemExit(
+            f"The saved title odds are out of date ({', '.join(missing)}). Run: "
+            "python -m cfb_sim.simulation.run"
+        )
 
     start = first_playoff_kickoff(games, season)
     replay = playoff_odds(as_known_at(games, start), playoff_teams, season, config, season_config)

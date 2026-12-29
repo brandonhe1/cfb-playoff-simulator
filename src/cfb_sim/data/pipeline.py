@@ -2,7 +2,7 @@
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date
+from datetime import UTC, date, datetime
 from pathlib import Path
 
 import pandas as pd
@@ -15,9 +15,13 @@ from cfb_sim.data.validate import DataError, validate
 SEASON_TYPES = ("regular", "postseason")
 
 
-def is_finished(season: int, today: date) -> bool:
+def season_end(season: int) -> datetime:
     """A season's championship is played in January of the following year."""
-    return today >= date(season + 1, 2, 1)
+    return datetime(season + 1, 2, 1, tzinfo=UTC)
+
+
+def is_finished(season: int, today: date) -> bool:
+    return today >= season_end(season).date()
 
 
 def season_requests(season: int) -> dict[str, tuple[str, dict]]:
@@ -38,7 +42,7 @@ def season_requests(season: int) -> dict[str, tuple[str, dict]]:
 
 def build_season(client: CFBDClient, season: int, refresh: bool) -> dict[str, pd.DataFrame]:
     raw = {
-        name: client.fetch(name, season, path, params, refresh)
+        name: client.fetch(name, season, path, params, refresh, season_end(season))
         for name, (path, params) in season_requests(season).items()
     }
 

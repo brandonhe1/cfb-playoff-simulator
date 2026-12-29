@@ -1,3 +1,6 @@
+import os
+from datetime import UTC, datetime
+
 import pytest
 
 from cfb_sim.data import client as client_module
@@ -59,3 +62,17 @@ def test_missing_key_is_explained(monkeypatch, tmp_path):
     monkeypatch.delenv("CFBD_API_KEY", raising=False)
     with pytest.raises(CFBDError, match="CFBD_API_KEY is not set"):
         CFBDClient(raw_dir=tmp_path).fetch("games", 2024, "/games", {})
+
+
+def test_file_saved_before_the_season_ended_is_downloaded_again(api, tmp_path):
+    queue, calls = api
+    queue += [FakeResponse(200, ["partial"]), FakeResponse(200, ["complete"])]
+    client = CFBDClient("key", tmp_path)
+    client.fetch("games", 2026, "/games", {})
+    end = datetime(2027, 2, 1, tzinfo=UTC)
+    saved = tmp_path / "2026" / "games.json"
+    os.utime(saved, (end.timestamp() - 1, end.timestamp() - 1))
+    assert client.fetch("games", 2026, "/games", {}, newer_than=end) == ["complete"]
+    os.utime(saved, (end.timestamp() + 1, end.timestamp() + 1))
+    assert client.fetch("games", 2026, "/games", {}, newer_than=end) == ["complete"]
+    assert len(calls) == 2

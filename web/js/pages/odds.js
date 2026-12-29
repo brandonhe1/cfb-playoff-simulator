@@ -21,7 +21,7 @@ export function render(main, data) {
     h("p", { class: "lede" }, `Each team's chances, from ${data.runs.toLocaleString("en-US")} simulated brackets. Forecast saved ${dayTime(latest.at)}.`),
     h("div", { class: "hero" }, h("strong", {}, over ? favorite.team : percent(favorite.odds.win_title)),
       h("span", {}, over ? "won the title" : `${favorite.team}, the current favorite`)),
-    !over && h("p", { class: "note" }, `That still leaves a ${100 - Math.round(favorite.odds.win_title * 100)}% chance that someone else wins.`),
+    ...(over ? [] : [h("p", { class: "note" }, `That still leaves a ${100 - Math.round(favorite.odds.win_title * 100)}% chance that someone else wins.`)]),
     h("section", {}, h("h2", {}, "Chance of reaching each round"),
       h("p", { class: "note" }, "Differences of a point or two are too small to mean anything."),
       oddsTable(rows, { beforeLabel: "Title, pre-playoff" })),

@@ -1,0 +1,77 @@
+name: update forecasts
+on:
+  schedule:
+    # 5:17 and 10:17 AM Eastern in December and January, when no playoff game is on.
+    - cron: "17 10,15 * 12,1 *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: pip install -e ".[dev]"
+
+      # Finished seasons never change, so keep them instead of downloading them each time.
+      - id: cache
+        uses: actions/cache/restore@v4
+        with:
+          path: data/raw
+          key: raw-data-${{ hashFiles('config/model.yaml') }}
+      - name: Update if anything changed
+        run: python -m cfb_sim.update
+        env:
+          CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
+      - if: steps.cache.outputs.cache-hit != 'true' && hashFiles('data/processed/games.parquet') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: data/raw
+          key: raw-data-${{ hashFiles('config/model.yaml') }}
+
+      - name: Test and commit
+        id: commit
+        run: |
+          git add predictions web/data/site.json
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+            exit 0
+          fi
+          if git diff --cached --name-only --diff-filter=a -- predictions | grep .; then
+            echo "::error::A saved forecast was changed. Forecasts are never edited."
+            exit 1
+          fi
+          pytest -q
+          node --test web/tests/*.test.js
+          git config user.name "Brandon He"
+          git config user.email "157532900+brandonhe1@users.noreply.github.com"
+          git commit -m "Update playoff forecast"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  # A push made by a workflow does not start other workflows, so publish from here.
+  publish:
+    needs: update
+    if: needs.update.outputs.changed == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml

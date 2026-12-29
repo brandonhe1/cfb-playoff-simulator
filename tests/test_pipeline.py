@@ -77,7 +77,7 @@ class FakeClient:
     def __init__(self):
         self.refreshed = []
 
-    def fetch(self, name, season, path, params, refresh):
+    def fetch(self, name, season, path, params, refresh, newer_than):
         self.refreshed.append(refresh)
         team = {"team": {"id": 1, "school": "A"}, "seed": 1, "firstRoundBye": True}
         return {

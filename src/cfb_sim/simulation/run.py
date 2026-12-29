@@ -13,7 +13,7 @@ import pandas as pd
 from cfb_sim.config import PROCESSED_DIR, ROOT, load_model_config, load_season_config
 from cfb_sim.forecast import save
 from cfb_sim.models.elo import EloParams, run_elo, win_probability
-from cfb_sim.simulation.bracket import Game, load_bracket, round_odds, simulate
+from cfb_sim.simulation.bracket import ROUNDS, Game, load_bracket, round_odds, simulate
 
 
 def as_known_at(games: pd.DataFrame, moment: pd.Timestamp) -> pd.DataFrame:
@@ -48,6 +48,28 @@ def decided_games(bracket: list[Game], games: pd.DataFrame, teams: list[str]) ->
     if winner_of:
         raise ValueError(f"finished games not in the bracket: {[sorted(g) for g in winner_of]}")
     return results
+
+
+def missing_results(odds: pd.DataFrame, games: pd.DataFrame) -> list[str]:
+    """Finished playoff games that saved odds do not reflect yet.
+
+    Comparing results, not times, also catches a game that was being played when the odds
+    were saved.
+    """
+    next_step = dict(
+        zip(ROUNDS, ["reach_quarterfinal", "reach_semifinal", "reach_final", "win_title"],
+            strict=True)
+    )  # fmt: skip
+    table = odds.set_index("team")
+    done = games[games["game_type"].eq("playoff") & games["home_margin"].notna()]
+    missing = []
+    for g in done.itertuples():
+        teams = [g.home_team, g.away_team]
+        winner, loser = teams if g.home_margin > 0 else teams[::-1]
+        chance = table[next_step[g.playoff_round]]
+        if chance[winner] != 1 or chance[loser] != 0:
+            missing.append(f"{winner} beat {loser}")
+    return missing
 
 
 def playoff_odds(

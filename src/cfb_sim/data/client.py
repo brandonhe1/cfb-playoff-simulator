@@ -3,6 +3,7 @@
 import json
 import os
 import time
+from datetime import datetime
 from pathlib import Path
 
 import requests
@@ -25,10 +26,22 @@ class CFBDClient:
         self.raw_dir = raw_dir
         self.retries = retries
 
-    def fetch(self, name: str, season: int, path: str, params: dict, refresh: bool = False):
-        """Return the response for one request, using data/raw/<season>/<name>.json if present."""
+    def fetch(
+        self,
+        name: str,
+        season: int,
+        path: str,
+        params: dict,
+        refresh: bool = False,
+        newer_than: datetime | None = None,
+    ):
+        """Return the response for one request, using data/raw/<season>/<name>.json if present.
+
+        A saved file from before `newer_than` is downloaded again.
+        """
         cache = self.raw_dir / str(season) / f"{name}.json"
-        if cache.exists() and not refresh:
+        old = newer_than and cache.exists() and cache.stat().st_mtime < newer_than.timestamp()
+        if cache.exists() and not refresh and not old:
             return json.loads(cache.read_text())
 
         data = self._get(path, params)

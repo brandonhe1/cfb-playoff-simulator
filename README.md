@@ -3,8 +3,8 @@
 Given the selected playoff field, estimate each team's chance of reaching every
 round and winning the title.
 
-**Status:** data pipeline, features, Elo baseline and margin models built and
-backtested. The simulator and website are next.
+**Status:** data pipeline, Elo baseline, margin models and playoff simulator built. The
+website is next.
 
 ## Setup
 
@@ -107,6 +107,34 @@ What this shows:
 
 2025 was scored once, after the model was chosen, and nothing was changed afterwards.
 It can't serve as an untouched test again. Full results are in `results/`.
+
+## Playoff simulator
+
+```bash
+python -m cfb_sim.data.pipeline                          # get the latest results
+python -m cfb_sim.simulation.run                         # save dated title odds
+python -m cfb_sim.simulation.run --as-of 2026-12-18      # replay past odds, not saved
+```
+
+The bracket is played 10,000 times. Finished games keep their real results, and each
+team's odds are the share of runs in which it got that far. With 10,000 runs, random noise
+is at most about one percentage point either way.
+
+- **Probabilities come from Elo**, because the margin models did not improve on it late in
+  the season. The simulator takes a table of matchup probabilities, so another model can
+  replace it.
+- **Ratings can be wrong, and that carries over.** Each run draws how much better or worse
+  each team is than its rating and keeps it for the whole bracket, so a team that pulls
+  off an upset is more likely to win again. Single-game probabilities stay the same.
+- **The size of that error is measured, not guessed.** With ratings frozen on November 1,
+  teams' later misses in 2016-2020 were correlated: about 10% of a game's variance per
+  team (95% interval 7% to 14%), or 5.5 points. Ratings know more by the playoff, so this
+  may be slightly too high.
+- With that uncertainty switched off, a test checks the simulator against exact
+  probabilities.
+
+It does not account for injuries, opt-outs, matchup styles or crowd advantages at
+neutral-site bowls. Bracket formats are in `config/seasons/`; add one file per season.
 
 ## Tests
 

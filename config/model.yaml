@@ -27,3 +27,9 @@ models:
 # Final choice, made on 2021-2024 before scoring the holdout. Boosting was not clearly
 # better than ridge, so the simpler model wins.
 model: ridge
+
+simulation:
+  runs: 10000
+  # Share of one game's unpredictability due to misjudging one team, which carries over
+  # between rounds. From `python -m cfb_sim.simulation.strength` on seasons before 2021.
+  strength_share: 0.105

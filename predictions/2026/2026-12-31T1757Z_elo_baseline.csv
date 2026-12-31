@@ -1,0 +1,4 @@
+forecast_at,model,game_id,season,playoff_round,kickoff,neutral_site,home_team,away_team,home_elo,away_elo,home_win_probability
+2026-12-31T17:57:20+00:00,elo_baseline,401874320,2026,quarterfinal,2027-01-01 17:00:00+00:00,True,Notre Dame,Iowa,1906.8,1863.0,0.5628
+2026-12-31T17:57:20+00:00,elo_baseline,401874342,2026,quarterfinal,2027-01-01 21:00:00+00:00,True,Georgia,BYU,2008.7,1844.1,0.7206
+2026-12-31T17:57:20+00:00,elo_baseline,401874321,2026,quarterfinal,2027-01-02 01:00:00+00:00,True,Wake Forest,Texas,1883.4,1872.9,0.5152
